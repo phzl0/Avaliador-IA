@@ -1,0 +1,38 @@
+/* Claro: folha pautada com caneta azul e correção em vermelho. Escuro: quadro-negro. */
+:root{color-scheme:light dark;
+ --folha:light-dark(#fff,#1d3a30);--pauta:light-dark(#d3e1f5,#2c5043);--margem:light-dark(#f0a3a3,#7d5a50);
+ --tinta:light-dark(#152a63,#f3f6ec);--apagado:light-dark(#46557e,#b9cfc1);
+ --vermelho:light-dark(#c01526,#ffb3a3);--certo:light-dark(#152a63,#ffe58a);--marca:light-dark(#fff1a8,#5b5420)}
+*{box-sizing:border-box}
+body{margin:0;color:var(--tinta);font:17px/32px "Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;background-color:var(--folha);
+ background-image:linear-gradient(90deg,transparent 63px,var(--margem) 63px,var(--margem) 65px,transparent 65px),repeating-linear-gradient(transparent 0 31px,var(--pauta) 31px 32px)}
+main{max-width:1080px;padding:64px 32px 96px 96px}
+h1,h2,p,dl,dd,ul{margin:0}
+h1{font-size:52px;line-height:64px;letter-spacing:-.02em}
+h2{font-size:25px;line-height:32px;overflow-wrap:anywhere}
+main>h2{margin:64px 0 32px}
+header p{color:var(--apagado)}
+.aviso{display:inline-block;margin-top:32px;padding:0 12px;background:var(--marca);font-weight:700}
+.alunos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:32px 56px;margin:32px 0}
+.aluno{display:grid;grid-template-columns:1fr auto;gap:0 20px;align-content:start}
+.nota{display:grid;place-items:center;align-self:start;min-width:124px;height:96px;padding:0 16px;border:4px solid var(--vermelho);border-radius:50% 46% 52% 48%/54% 48% 52% 46%;transform:rotate(-5deg);
+ color:var(--vermelho);font:700 46px/1 "Segoe Print","Bradley Hand","Chalkboard SE","Comic Neue",cursive}
+.nota.sem{font-size:20px}
+dl{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:0 40px}
+dt{color:var(--apagado)}dd{font-size:21px;font-weight:700;font-variant-numeric:tabular-nums}
+.aluno .falha{grid-column:1/-1}
+.falha,.errado{color:var(--vermelho)}.certo{color:var(--certo)}.falha,.errado,.certo{font-weight:700}
+.parecer{max-width:68ch}
+.rolar{overflow-x:auto}
+table{border-collapse:collapse;min-width:min(100%,560px)}
+th,td{height:32px;padding:0 36px 0 0;text-align:left;line-height:32px;white-space:nowrap}
+thead th{color:var(--apagado);font-weight:400}tbody th{font-weight:700}
+td{font-variant-numeric:tabular-nums}.vermelha{color:var(--vermelho);font-weight:700}
+summary{cursor:pointer}
+.questao{margin-bottom:32px}.questao>summary{font-weight:700}.questao>summary>span:last-child{margin-left:12px}
+.questao ul{list-style:none;padding:0}.questao li{overflow-wrap:anywhere}
+blockquote{margin:0 0 0 20px;white-space:pre-wrap}
+pre{margin:0 0 0 20px;font:15px/32px ui-monospace,Consolas,monospace;white-space:pre-wrap;color:var(--apagado)}
+:focus-visible{outline:3px solid var(--vermelho);outline-offset:3px}
+@media(max-width:640px){body{background-image:linear-gradient(90deg,transparent 15px,var(--margem) 15px,var(--margem) 17px,transparent 17px),repeating-linear-gradient(transparent 0 31px,var(--pauta) 31px 32px)}main{padding:32px 16px 64px 30px}h1{font-size:38px}h2{font-size:21px}.nota{min-width:98px;height:76px;font-size:36px}th,td{padding-right:22px}}
+@media print{body{background:none}}

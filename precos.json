@@ -1,0 +1,12 @@
+{
+  "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+  "conferido_em": "2026-12-28",
+  "unidade": "dólares por 1 milhão de tokens, camada paga padrão; a saída inclui o raciocínio",
+  "modelos": {
+    "gemini-3.8-flash": [{"desde": "2026-01-01", "entrada": 0.75, "saida": 3.75}, {"desde": "2027-01-01", "entrada": 1.5, "saida": 7.5}],
+    "gemini-3.6-flash": [{"desde": "2026-01-01", "entrada": 0.75, "saida": 3.75}, {"desde": "2027-01-01", "entrada": 1.5, "saida": 7.5}],
+    "gemini-3.5-flash-lite": [{"desde": "2026-01-01", "entrada": 0.3, "saida": 2.5}],
+    "gemini-3.1-flash-lite": [{"desde": "2026-01-01", "entrada": 0.25, "saida": 1.5}],
+    "gemini-2.5-flash-lite": [{"desde": "2026-01-01", "entrada": 0.1, "saida": 0.4}]
+  }
+}
